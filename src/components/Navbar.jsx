@@ -2,13 +2,9 @@ import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { profile } from '../data.js'
 import ThemeToggle from './ThemeToggle.jsx'
+import { tools } from '../tools/tools.js'
 
 const links = ['about', 'experience', 'skills', 'education', 'contact']
-
-// Add future tools here; each shows up in the "Tools" menu.
-const tools = [
-  { href: '#/tools/pdf-editor', label: 'PDF Editor', desc: 'Edit text, add images and sign PDFs' },
-]
 
 export default function Navbar({ onTool = false }) {
   const [open, setOpen] = useState(false)

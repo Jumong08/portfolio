@@ -1,0 +1,82 @@
+// Reference library shown under the analyzer. `auto: true` marks topics the analyzer checks itself.
+const t = (name, text, auto = false) => ({ name, text, auto })
+
+export const knowledge = [
+  { title: 'Market basics', items: [
+    t('Pips, lots and spread', 'A pip is 0.0001 on most pairs and 0.01 on JPY pairs. A standard lot is 100,000 units, a mini lot 10,000 and a micro lot 1,000. The spread is a cost paid on every trade.'),
+    t('Leverage and margin', 'Leverage multiplies gains and losses alike. Size positions from the stop distance, not from the leverage available.'),
+    t('Order types', 'A buy limit sits below price and a sell limit above it. A buy stop sits above price and a sell stop below it. Limits wait for a pullback; stops join a breakout.', true),
+    t('Sessions', 'Tokyo is usually quieter, London brings volume, and the London–New York overlap is the most active. Breakouts in thin hours fail more often.'),
+    t('Correlation', 'EUR/USD and GBP/USD often move together, and opposite to USD/CHF. Several correlated positions behave like one larger position.'),
+    t('Multi-timeframe analysis', 'Set direction on a higher timeframe (D1/H4), find the zone on H1 and refine the entry on M15/M5. One screenshot shows one timeframe only.'),
+  ] },
+  { title: 'Price action and structure', items: [
+    t('Market structure', 'Higher highs and higher lows make an uptrend; lower highs and lower lows a downtrend. Mixed swings mean a range.', true),
+    t('Break of structure and change of character', 'A close beyond the last swing in the trend direction is continuation. A close beyond the opposite swing is an early reversal warning.', true),
+    t('Support and resistance', 'Zones where price turned before. Repeated touches show a level is watched, but each test also uses up resting orders.', true),
+    t('Role reversal', 'Broken resistance often acts as support on the retest, and the reverse.'),
+    t('Supply and demand', 'Zones that price left quickly. Fresh, untested zones are preferred to ones visited many times.'),
+    t('Trendlines and channels', 'Two touches draw a line and a third validates it. Channel edges give entries and the opposite edge gives targets.', true),
+    t('Breakout and retest', 'Wait for a close beyond the level, then enter on the retest. This filters some false breaks and misses some runaway moves.'),
+  ] },
+  { title: 'Candlestick patterns', items: [
+    t('Pin bar, hammer, shooting star', 'A long wick shows rejection. It matters at a level and means little in mid-range.', true),
+    t('Engulfing', 'A body that covers the prior opposite body, showing a shift in control.', true),
+    t('Doji and inside bar', 'Indecision or compression. Trade the break rather than the candle.', true),
+    t('Morning and evening star', 'Three-candle reversal: strong move, pause, strong opposite move.', true),
+    t('Three soldiers and three crows', 'Three strong candles in one direction. Strong momentum, but often late for an entry.', true),
+  ] },
+  { title: 'Chart patterns', items: [
+    t('Double top and bottom', 'Two failures at one price, confirmed by a neckline break. Target: the pattern height.', true),
+    t('Head and shoulders', 'Three peaks with the middle highest, confirmed on a neckline close. The inverse version is bullish.', true),
+    t('Triangles', 'Ascending leans bullish, descending leans bearish, symmetrical can break either way.', true),
+    t('Rectangles', 'Trade the edges toward the middle, or wait for a close outside.', true),
+    t('Flags, pennants and wedges', 'Flags and pennants are pauses in a trend. Rising wedges tend to break down and falling wedges up.'),
+    t('Harmonics', 'Gartley, Bat, Butterfly and Crab use fixed Fibonacci ratios. Identification is subjective.'),
+  ] },
+  { title: 'Indicators', items: [
+    t('Moving averages', 'EMA 20/50/200 show trend and dynamic support. Crossovers lag and whipsaw in ranges.', true),
+    t('RSI', 'Above 70 is overbought, below 30 oversold. In strong trends it can stay extreme for a long time.', true),
+    t('MACD', 'Difference of two EMAs; the histogram shows momentum building or fading.', true),
+    t('Divergence', 'Price makes a new extreme and momentum does not: the move may be weakening. Needs confirmation.', true),
+    t('Bollinger Bands', 'Two standard deviations around a 20 average. A squeeze often precedes expansion.', true),
+    t('ATR', 'Average range per candle. Used for stop distance so normal noise does not stop the trade.', true),
+    t('ADX', 'Above about 25 favours trend methods; below 20 favours range methods.', true),
+    t('Stochastic, Ichimoku, VWAP, pivots', 'Other common tools. Several indicators built from the same price are not independent confirmation.'),
+  ] },
+  { title: 'Fibonacci and wave methods', items: [
+    t('Retracements', '38.2%, 50%, 61.8% and 78.6% are watched pullback areas, most useful where they meet a swing level.', true),
+    t('Extensions', '127.2% and 161.8% are common profit targets beyond the prior swing.'),
+    t('Elliott Wave', 'Five waves with the trend, three against. Counts are subjective and often revised.'),
+    t('Wyckoff', 'Accumulation, markup, distribution, markdown. Springs and upthrusts are false breaks at range edges.'),
+  ] },
+  { title: 'Smart money concepts', items: [
+    t('Order blocks', 'The last opposite candle before a strong push, treated as a zone for a limit entry.', true),
+    t('Fair value gaps', 'A three-candle gap left by a fast move that price may revisit.', true),
+    t('Liquidity sweeps', 'Price runs stops beyond equal highs or lows, then closes back inside.', true),
+    t('Premium and discount', 'Prefer buying in the lower part of the range and selling in the upper part.', true),
+    t('Kill zones', 'Time windows around the London and New York opens when sweeps are said to be most common.'),
+  ] },
+  { title: 'Trading strategies', items: [
+    t('Trend pullback', 'Trade with structure, using a limit at confluence of swing level, Fibonacci and EMA. Stop beyond the zone.', true),
+    t('Range fade', 'Buy support and sell resistance when ADX is low. Exit when price closes outside.'),
+    t('London breakout', 'Trade the break of the Asian range. Skip when that range is already wide.'),
+    t('Mean reversion', 'Fade stretched moves back to the average. Dangerous in strong trends.'),
+    t('Scalping, day, swing, position', 'Minutes, hours, days, weeks. Shorter styles pay a larger share of results in spread.'),
+    t('Carry and grid or martingale', 'Carry earns the rate difference and suffers in risk-off moves. Grid and martingale hide risk until one large loss.'),
+  ] },
+  { title: 'Fundamentals', items: [
+    t('Interest rates', 'Expected rate paths are a main driver. Surprise relative to expectations moves price more than the number.'),
+    t('Key releases', 'CPI, NFP, GDP, PMI and central bank decisions. Spreads widen and stops slip around them. The analyzer cannot see news.'),
+    t('Risk sentiment', 'Risk-off has often favoured USD, JPY and CHF; risk-on AUD, NZD and CAD.'),
+    t('COT and positioning', 'Extreme speculative positioning can mark crowded trades but times them poorly.'),
+  ] },
+  { title: 'Risk and psychology', items: [
+    t('Position sizing', 'Lots = (balance × risk %) ÷ (stop in pips × pip value). Many traders cap risk at 0.5–2% per trade.'),
+    t('Risk to reward', 'Break-even win rate = 1 ÷ (1 + R). At 2R you need about 33% before costs.', true),
+    t('Stop placement', 'Beyond the point that proves the idea wrong, plus an ATR buffer.', true),
+    t('Expectancy', '(win % × average win) − (loss % × average loss) − costs. A high win rate alone says little.'),
+    t('Drawdown', 'A 50% loss needs a 100% gain to recover. Set daily and weekly loss limits.'),
+    t('Discipline', 'Keep a journal, avoid revenge trades and moving stops, and test on a demo account first.'),
+  ] },
+]

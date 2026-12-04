@@ -1,12 +1,3 @@
-/* ---------- Tool page ---------- */
-.tool-page { padding: 40px 0 72px; }
-.tool-head { margin-bottom: 24px; }
-.tool-back { display: inline-flex; font-size: .88rem; font-weight: 600; margin-bottom: 18px; }
-.tool-back:hover { text-decoration: underline; }
-.tool-lead { color: var(--muted); max-width: 640px; margin-top: 10px; }
-.tool-features { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; list-style: none; }
-.container-wide { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
-
 /* ---------- Editor shell ---------- */
 .pdf-editor {
   border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface);
@@ -30,8 +21,6 @@
 .pdf-tool:hover:not(:disabled) { background: var(--bg-alt); color: var(--text); }
 .pdf-tool.active { background: var(--accent-soft); color: var(--accent); border-color: var(--border-strong); }
 .pdf-tool:disabled { opacity: .45; cursor: not-allowed; }
-.btn-sm { padding: 8px 14px; font-size: .88rem; border-radius: 9px; }
-.btn:disabled { opacity: .5; cursor: not-allowed; transform: none; box-shadow: none; }
 
 .pdf-zoom { display: inline-flex; border: 1px solid var(--border); border-radius: 9px; overflow: hidden; }
 .pdf-zoom button { padding: 6px 11px; font-size: .88rem; color: var(--text-2); }

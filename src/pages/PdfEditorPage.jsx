@@ -1,4 +1,5 @@
 import PdfEditor from '../tools/pdf/PdfEditor.jsx'
+import '../tools/tool-page.css'
 import '../tools/pdf/pdf-editor.css'
 
 const features = ['Edit existing text', 'Add text', 'Add images', 'Draw or type a signature', 'Private: runs in your browser']

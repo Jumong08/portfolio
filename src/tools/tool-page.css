@@ -1,0 +1,11 @@
+/* ---------- Tool page ---------- */
+.tool-page { padding: 40px 0 72px; }
+.tool-head { margin-bottom: 24px; }
+.tool-back { display: inline-flex; font-size: .88rem; font-weight: 600; margin-bottom: 18px; }
+.tool-back:hover { text-decoration: underline; }
+.tool-lead { color: var(--muted); max-width: 640px; margin-top: 10px; }
+.tool-features { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; list-style: none; }
+.container-wide { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.btn-sm { padding: 8px 14px; font-size: .88rem; border-radius: 9px; }
+.btn:disabled { opacity: .5; cursor: not-allowed; transform: none; box-shadow: none; }
+@media (max-width: 760px) { .container-wide { padding: 0 12px; } .tool-page { padding-top: 28px; } }

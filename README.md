@@ -16,4 +16,6 @@ All text (skills, experience, contact) lives in `src/data.js`.
     npm run build   # output in dist/
 
 ## Tools
-- **PDF Editor** (`#/tools/pdf-editor`, under **Tools** in the nav): edit existing text, add text, images and a drawn, typed or uploaded (PNG/JPG) signature, then download the PDF. Add more tools to the `tools` list in `src/components/Navbar.jsx`. Runs fully in the browser with pdf.js (rendering) and pdf-lib (saving); code is in `src/tools/pdf/` and is lazy-loaded so it doesn't slow the portfolio down.
+- **PDF Editor** (`#/tools/pdf-editor`, under **Tools** in the nav): edit existing text, add text, images and a drawn, typed or uploaded (PNG/JPG) signature, then download the PDF. Add more tools to the `tools` list in `src/tools/tools.js`. Runs fully in the browser with pdf.js (rendering) and pdf-lib (saving); code is in `src/tools/pdf/` and is lazy-loaded so it doesn't slow the portfolio down.
+
+- **Forex Chart Analyzer** (`#/tools/forex-analyzer`): reads candles from a chart screenshot and reports bias, levels, buy/sell limits and simulated TP/SL odds, plus a strategy library. Code is in `src/tools/forex/`. The image stays in the browser; tesseract.js downloads its OCR engine from a CDN on first use. Educational only.
